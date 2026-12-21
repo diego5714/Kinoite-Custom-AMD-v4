@@ -29,7 +29,7 @@ modules:
     repos:
       files:
         - https://pkgs.tailscale.com/stable/fedora/tailscale.repo
-      nonfree: rpmfusion
+      nonfree: negativo17
       copr:
         - ecomaikgolf/typst
 
