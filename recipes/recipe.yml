@@ -29,6 +29,7 @@ modules:
     repos:
       files:
         - https://pkgs.tailscale.com/stable/fedora/tailscale.repo
+      nonfree: rpmfusion
       copr:
         - ecomaikgolf/typst
 
@@ -38,6 +39,9 @@ modules:
         - repo: tailscale-stable
           packages:
             - tailscale
+        - repo: rpmfusion-nonfree
+          packages:
+            - steam
 
         # CLI Utilities #####################
         - binutils
