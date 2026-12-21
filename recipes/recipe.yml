@@ -39,9 +39,6 @@ modules:
         - repo: tailscale-stable
           packages:
             - tailscale
-        - repo: rpmfusion-nonfree
-          packages:
-            - steam
 
         # CLI Utilities #####################
         - binutils
@@ -64,6 +61,7 @@ modules:
         - okular
         - simple-scan
         - smb4k
+        - steam
         - virt-manager
 
         # Configuration and libraries #######
