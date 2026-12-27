@@ -57,6 +57,7 @@ modules:
         - gnome-disk-utility
         - goverlay
         - gwenview
+        - kcalc
         - kvantum
         - okular
         - simple-scan
@@ -274,9 +275,7 @@ modules:
           - com.github.tchx84.Flatseal
           - io.github.thetumultuousunicornofdarkness.cpu-x
           - org.kde.haruna
-          - org.kde.kcalc
           - com.bitwarden.desktop
-          - com.vscodium.codium
 
   - type: script
     scripts:
